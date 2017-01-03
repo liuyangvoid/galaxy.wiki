@@ -1,3 +1,7 @@
-Welcome to the galaxy wiki!
+#第一篇日记
 
-hellword
+```java
+   public void hellword(){
+      return hellowrd;
+   }
+```
